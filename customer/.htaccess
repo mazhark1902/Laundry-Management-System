@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /laundry/customer/
+
+# Menghilangkan ekstensi .php dari URL
+RewriteRule ^order$ order.php [L]
+RewriteRule ^tracking$ tracking.php [L]
+RewriteRule ^history$ history.php [L]
+RewriteRule ^notification$ notification.php [L]
+RewriteRule ^setting$ setting.php [L]
